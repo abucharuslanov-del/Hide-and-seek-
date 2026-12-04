@@ -1,6 +1,1 @@
-{
-  "appId": "com.hideandseek.online",
-  "appName": "Hide and Seek Online",
-  "webDir": "public",
-  "bundledWebRuntime": false
-}
+{"appId":"com.guintes.hideandseek","appName":"Hide & Seek 3D","webDir":"public","server":{"androidScheme":"https"}}
