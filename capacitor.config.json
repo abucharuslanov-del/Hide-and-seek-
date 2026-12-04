@@ -1,0 +1,6 @@
+{
+  "appId": "com.hideandseek.online",
+  "appName": "Hide and Seek Online",
+  "webDir": "public",
+  "bundledWebRuntime": false
+}
