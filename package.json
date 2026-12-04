@@ -1,0 +1,19 @@
+{
+  "name": "hide-and-seek-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D online Hide and Seek game for 2-50 players",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "build:android": "npm install && npx cap sync android"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3"
+  }
+}
