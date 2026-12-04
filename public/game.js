@@ -1,5 +1,5 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-const SERVER=location.protocol==='file:'?'https://hide-and-seek-online.onrender.com':location.origin;
+const SERVER=(location.protocol==='file:'||location.hostname==='localhost')?'https://hide-and-seek-online.onrender.com':location.origin;
 const socket=io(SERVER,{transports:['websocket','polling']});let scene,camera,renderer,me,started=false,isHost=false,last=0;const players=new Map(),keys={};
 const canvas=document.querySelector('#game');
 function setup(){scene=new THREE.Scene();scene.background=new THREE.Color(0x8bc8e8);scene.fog=new THREE.Fog(0x8bc8e8,25,65);camera=new THREE.PerspectiveCamera(65,innerWidth/innerHeight,.1,100);renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);scene.add(new THREE.HemisphereLight(0xffffff,0x526b42,2));let sun=new THREE.DirectionalLight(0xffffff,2);sun.position.set(8,15,6);scene.add(sun);let floor=new THREE.Mesh(new THREE.PlaneGeometry(50,50),new THREE.MeshStandardMaterial({color:0x4d9b65}));floor.rotation.x=-Math.PI/2;scene.add(floor);
